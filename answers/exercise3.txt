@@ -1,0 +1,10 @@
+docker start -i reverent_rosalind
+root@201fe9f05c04:/# apt-get update
+root@201fe9f05c04:/# apt-get -y install nano
+root@201fe9f05c04:/# cd usr/src/app
+root@201fe9f05c04:/usr/src/app# ls
+index.js
+root@201fe9f05c04:/usr/src/app# nano index.js
+Insert "console.log('Hello world)", save and exit with ctrl + x, y, enter
+root@201fe9f05c04:/usr/src/app# ls
+index.js

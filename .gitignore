@@ -1,5 +1,7 @@
 node_modules/
 .env
+test/
+hello-front/
 
 todo-app/redis_data/
 todo-app/mongo_data/

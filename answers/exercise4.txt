@@ -1,0 +1,8 @@
+root@201fe9f05c04:/usr/src/app# apt-get update
+root@201fe9f05c04:/usr/src/app# apt-get -y install curl
+root@201fe9f05c04:/usr/src/app# curl -sL https://deb.nodesource.com/setup_24.x | bash
+root@201fe9f05c04:/usr/src/app# apt install -y nodejs
+Select region 8, Europe and time zone 18 Helsinki
+root@201fe9f05c04:/usr/src/app# node index.js
+Hello world
+root@201fe9f05c04:/usr/src/app#
